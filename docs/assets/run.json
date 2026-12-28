@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-27T02:17:15Z",
- "seconds": 12.2,
+ "generated": "2026-12-28T02:41:56Z",
+ "seconds": 13.1,
  "boards_probed": 87,
- "raw": 14374,
- "deduped": 11784,
+ "raw": 14378,
+ "deduped": 11803,
  "bands": {
-  "out": 11555,
-  "worth a look": 70,
-  "stretch": 112,
-  "strong": 47
+  "out": 11577,
+  "worth a look": 72,
+  "stretch": 106,
+  "strong": 48
  },
- "written": 229,
+ "written": 226,
  "per_source": {
-  "ashby": 2255,
-  "greenhouse": 8581,
+  "ashby": 2252,
+  "greenhouse": 8588,
   "lever": 997,
   "smartrecruiters": 811,
   "workable": 659,
